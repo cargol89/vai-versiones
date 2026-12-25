@@ -3,6 +3,9 @@
         "vai-admin": {
             "version": "1.0.0"
         },
+        "vai-base": {
+            "version": "1.0.0"
+        },
         "vai-chat": {
             "version": "1.0.1"
         },
