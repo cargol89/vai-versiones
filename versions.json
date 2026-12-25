@@ -27,6 +27,9 @@
         "vai-mdw": {
             "version": "1.4.0"
         },
+        "vai-radio": {
+            "version": "1.0.0"
+        },
         "vai-target": {
             "version": "1.1.2"
         },
