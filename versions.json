@@ -9,6 +9,9 @@
         "vai-chat": {
             "version": "1.0.1"
         },
+        "vai-dispatch": {
+            "version": "1.0.0"
+        },
         "vai-hud": {
             "version": "1.4.0"
         },
