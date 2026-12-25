@@ -26,6 +26,9 @@
         },
         "vai-ui": {
             "version": "2.4.0"
+        },
+        "vai-vehicles": {
+            "version": "1.0.0"
         }
     }
 }
