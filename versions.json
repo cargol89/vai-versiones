@@ -15,6 +15,9 @@
         "vai-inventory": {
             "version": "2.1.4"
         },
+        "vai-items": {
+            "version": "1.0.0"
+        },
         "vai-keys": {
             "version": "1.0.0"
         },
