@@ -3,6 +3,9 @@
         "vai-admin": {
             "version": "1.0.0"
         },
+        "vai-appearance": {
+            "version": "1.0.0"
+        },
         "vai-base": {
             "version": "1.0.0"
         },
