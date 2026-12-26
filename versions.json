@@ -15,6 +15,9 @@
         "vai-hud": {
             "version": "1.4.0"
         },
+        "vai-inicio": {
+            "version": "1.0.0"
+        },
         "vai-inventory": {
             "version": "2.1.4"
         },
