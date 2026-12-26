@@ -3,6 +3,12 @@
         "vai-admin": {
             "version": "1.0.0"
         },
+        "vai-animations": {
+            "version": "1.0.0"
+        },
+        "vai-animations-extra": {
+            "version": "1.0.0"
+        },
         "vai-appearance": {
             "version": "1.0.0"
         },
