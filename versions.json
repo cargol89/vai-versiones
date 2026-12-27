@@ -12,6 +12,9 @@
         "vai-appearance": {
             "version": "1.0.0"
         },
+        "vai-bank": {
+            "version": "1.0.0"
+        },
         "vai-base": {
             "version": "1.0.0"
         },
@@ -55,6 +58,9 @@
             "version": "1.0.0"
         },
         "vai-radio": {
+            "version": "1.0.0"
+        },
+        "vai-registers": {
             "version": "1.0.0"
         },
         "vai-target": {
