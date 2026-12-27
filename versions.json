@@ -54,6 +54,9 @@
         "vai-keys": {
             "version": "1.0.0"
         },
+        "vai-logs": {
+            "version": "1.0.0"
+        },
         "vai-mdw": {
             "version": "1.4.0"
         },
