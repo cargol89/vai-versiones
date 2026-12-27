@@ -43,7 +43,7 @@
             "version": "1.2.1"
         },
         "vai-garages": {
-            "version": "1.4.0"
+            "version": "1.5.0"
         },
         "vai-hud": {
             "version": "1.6.0"
@@ -61,13 +61,13 @@
             "version": "1.2.0"
         },
         "vai-keys": {
-            "version": "1.8.0"
+            "version": "1.9.0"
         },
         "vai-logs": {
             "version": "1.0.4"
         },
         "vai-mdw": {
-            "version": "1.20.2"
+            "version": "1.21.0"
         },
         "vai-minigames": {
             "version": "1.1.0"
