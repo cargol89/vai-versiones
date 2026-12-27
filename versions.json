@@ -30,6 +30,9 @@
         "vai-cinecam": {
             "version": "1.0.0"
         },
+        "vai-custom": {
+            "version": "1.0.0"
+        },
         "vai-dispatch": {
             "version": "1.0.0"
         },
