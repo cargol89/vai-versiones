@@ -21,6 +21,9 @@
         "vai-blindado": {
             "version": "1.0.0"
         },
+        "vai-business": {
+            "version": "1.0.0"
+        },
         "vai-chat": {
             "version": "1.0.1"
         },
