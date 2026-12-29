@@ -66,6 +66,9 @@
         "vai-logs": {
             "version": "1.0.4"
         },
+        "vai-map": {
+            "version": "1.0.0"
+        },
         "vai-mdw": {
             "version": "1.21.0"
         },
