@@ -30,6 +30,12 @@
         "vai-cinecam": {
             "version": "1.1.0"
         },
+        "vai-clothing": {
+            "version": "1.3.0"
+        },
+        "vai-core": {
+            "version": "1.0.0"
+        },
         "vai-custom": {
             "version": "1.4.1"
         },
@@ -38,6 +44,9 @@
         },
         "vai-dispatch": {
             "version": "1.9.0"
+        },
+        "vai-drugs": {
+            "version": "1.2.2"
         },
         "vai-fuel": {
             "version": "1.2.1"
@@ -55,7 +64,7 @@
             "version": "2.13.2"
         },
         "vai-inventory-v2": {
-            "version": "1.6.0"
+            "version": "1.8.1"
         },
         "vai-items": {
             "version": "1.7.0"
@@ -70,7 +79,7 @@
             "version": "1.0.4"
         },
         "vai-map": {
-            "version": "1.0.0"
+            "version": "1.1.0"
         },
         "vai-mdw": {
             "version": "1.21.0"
@@ -79,7 +88,7 @@
             "version": "1.1.0"
         },
         "vai-minigames-v2": {
-            "version": "1.0.0"
+            "version": "1.1.0"
         },
         "vai-npc": {
             "version": "1.2.1"
@@ -89,6 +98,9 @@
         },
         "vai-phone": {
             "version": "1.17.0"
+        },
+        "vai-properties": {
+            "version": "1.0.0"
         },
         "vai-racing": {
             "version": "1.0.1"
