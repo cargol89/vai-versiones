@@ -131,6 +131,9 @@
         },
         "vai-vehicles": {
             "version": "1.13.0"
+        },
+        "vai-viviendas": {
+            "version": "1.0.0"
         }
     }
 }
