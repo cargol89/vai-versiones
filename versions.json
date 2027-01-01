@@ -126,6 +126,9 @@
         "vai-restaurants": {
             "version": "1.3.0"
         },
+        "vai-seatbelt": {
+            "version": "1.0.0"
+        },
         "vai-target": {
             "version": "1.8.1"
         },
