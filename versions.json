@@ -43,7 +43,7 @@
             "version": "1.1.0"
         },
         "vai-dispatch": {
-            "version": "1.10.0"
+            "version": "1.11.0"
         },
         "vai-dispatch-enhanced": {
             "version": "1.1.0"
@@ -106,7 +106,7 @@
             "version": "1.18.0"
         },
         "vai-properties": {
-            "version": "1.0.0"
+            "version": "1.1.0"
         },
         "vai-properties-enhanced": {
             "version": "1.1.0"
@@ -137,6 +137,9 @@
         },
         "vai-vehicles": {
             "version": "1.14.0"
+        },
+        "vai-viviendas": {
+            "version": "1.0.0"
         },
         "vai-viviendas-enhanced": {
             "version": "1.1.0"
