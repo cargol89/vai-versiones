@@ -1,7 +1,7 @@
 {
     "resources": {
         "vai-admin": {
-            "version": "1.45.0"
+            "version": "1.46.0"
         },
         "vai-animations": {
             "version": "1.1.0"
@@ -40,7 +40,7 @@
             "version": "1.6.0"
         },
         "vai-dealership": {
-            "version": "1.6.0"
+            "version": "1.7.0"
         },
         "vai-dispatch": {
             "version": "1.13.0"
@@ -148,7 +148,7 @@
             "version": "2.14.0"
         },
         "vai-vehicles": {
-            "version": "1.18.0"
+            "version": "1.19.0"
         },
         "vai-viviendas": {
             "version": "1.0.0"
